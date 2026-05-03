@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/c/Users/mukch/projects/render/**)",
+      "Bash(python simple.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
